@@ -1,0 +1,17 @@
+Atue como um professor de TI. Estou aprendendo a criar meu primeiro site (HTML, CSS, JS) e usei GitHub e Vercel. Me explique de forma simples os conceitos:
+
+O que é Git e o que é o GitHub?
+
+R: Git é um sistema de controle de versão que registra mudanças no seu código ao longo do tempo; permite criar "checkpoints" (commits), voltar no tempo, e trabalhar em paralelo com branches. GitHub é um serviço online que armazena repositórios Git na nuvem, facilita colaboração, issues, pull requests e integração com serviços de deploy.
+
+O que é uma 'branch'? Por que eu criei a branch 'desenvolvimento' em vez de usar a 'main'?
+
+R: Uma branch é uma linha paralela de desenvolvimento. Criar `desenvolvimento` permite trabalhar sem afetar o código oficial em `main`. Dessa forma, você pode testar e validar antes de mesclar para `main`.
+
+O que é 'deploy'? O que a Vercel fez com o meu código?
+
+R: Deploy é publicar seu código em um servidor para que outras pessoas acessem. A Vercel pegou seu repositório (branch `desenvolvimento`), executou o processo de build (se necessário), colocou os arquivos numa CDN e expôs uma URL pública.
+
+O que é 'CI/CD' (Integração Contínua/Deploy Contínuo)? O que aconteceu quando eu fiz o segundo 'push' e o site mudou sozinho?
+
+R: CI/CD é um conjunto de práticas onde mudanças no código disparam automaticamente testes e deploys. Quando você fez o segundo push, o GitHub notificou a Vercel, que iniciou um novo build e atualizou o site publicado — por isso a alteração apareceu sozinha.

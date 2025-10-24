@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Musicas — Demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">MyMusic</h1>
+        <nav class="nav">
+          <a href="#">Início</a>
+          <a href="#lista">Músicas</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <h2>Uma vitrine de músicas — projeto educacional</h2>
+        <p>Exemplo de site responsivo com cards no estilo Spotify. Pronto para deploy.</p>
+      </section>
+
+      <!-- Section: lista de músicas -->
+      <!-- Copilot Explains: Usei <section> para agrupar conteúdo relacionado e melhorar semântica. -->
+      <section id="lista" class="music-section container">
+        <h3>Top Músicas</h3>
+        <div id="lista-de-musicas" class="music-list" aria-live="polite"></div>
+      </section>
+
+      <section id="sobre" class="container about">
+        <h3>Sobre este projeto</h3>
+        <p>Projeto de estudo: HTML, CSS, JS, Git e Deploy (Vercel).</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Feito para aprendizado • Lucca Zanetti</small>
+      </div>
+    </footer>
+
+    <!-- Copilot: crie o array 'musicas' e uma função para renderizar no arquivo app.js -->
+    <!-- Copilot Explains: 'display: flex' é usado no CSS para transformar um container e alinhar os filhos num eixo; facilita o layout dos cards. -->
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
